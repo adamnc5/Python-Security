@@ -1,0 +1,24 @@
+2026-12-22 08:01:12 SUCCESS user=mgarcia ip=192.0.2.10
+2026-12-22 08:03:45 FAIL user=admin ip=203.0.113.5
+2026-12-22 08:03:47 FAIL user=admin ip=203.0.113.5
+2026-12-22 08:03:49 FAIL user=root ip=203.0.113.5
+2026-12-22 08:10:02 FAIL user=jsmith ip=192.0.2.23
+2026-12-22 08:10:20 SUCCESS user=jsmith ip=192.0.2.23
+2026-12-22 08:15:31 FAIL user=admin ip=203.0.113.5
+2026-12-22 08:15:33 FAIL user=administrator ip=203.0.113.5
+2026-12-22 08:22:09 FAIL user=klee ip=198.51.100.77
+2026-12-22 08:22:11 FAIL user=mgarcia ip=198.51.100.77
+
+2026-12-22 08:22:13 FAIL user=jsmith ip=198.51.100.77
+2026-12-22 08:22:15 FAIL user=apatel ip=198.51.100.77
+2026-12-22 08:22:17 FAIL user=tnguyen ip=198.51.100.77
+### log service restarted ###
+2026-12-22 08:30:44 SUCCESS user=apatel ip=192.0.2.41
+2026-12-22 08:35:02 FAIL user=admin ip=203.0.113.5
+2026-12-22 08:41:19 FAIL user=klee ip=192.0.2.58
+2026-12-22 08:41:40 FAIL user=klee ip=192.0.2.58
+2026-12-22 08:42:05 SUCCESS user=klee ip=192.0.2.58
+2026-12-22 08:50:13 FAIL user=rbrown ip=198.51.100.77
+2026-12-22 08:50:15 SUCCESS user=dwilson ip=198.51.100.77
+2026-12-22 09:02
+2026-12-22 09:05:51 FAIL user=tnguyen ip=192.0.2.10
